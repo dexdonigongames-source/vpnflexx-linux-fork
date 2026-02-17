@@ -1,0 +1,8 @@
+Package: vpnflexx
+Version: 0.3.0
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: vpnflexx team <devnull@example.com>
+Depends: network-manager
+Description: Linux VPN desktop app with config import and WireGuard connect
