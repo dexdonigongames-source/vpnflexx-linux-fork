@@ -1,0 +1,7 @@
+Package: vpnflexx
+Version: 0.2.0
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: vpnflexx team <devnull@example.com>
+Description: Linux VPN client core MVP with kill switch and config import
